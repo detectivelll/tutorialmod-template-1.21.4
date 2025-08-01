@@ -1,0 +1,20 @@
+{
+    "item.tutorialmod.fried_egg":"煎蛋",
+    "item.tutorialmod.salt":"食盐",
+    "item.tutorialmod.human_meat": "“腊肉”",
+    "item.tutorialmod.golden_carrot_sword": "金胡萝卜剑",
+    "itemGroup.tutorialmod": "金胡萝卜的魔法",
+    "item.tutorialmod.carrot_helmet":"金胡萝卜头盔",
+    "item.tutorialmod.carrot_chestplate":"金胡萝卜胸甲",
+    "item.tutorialmod.carrot_leggings":"金胡萝卜护腿",
+    "item.tutorialmod.carrot_boots":"金胡萝卜靴",
+    "item.tutorialmod.stick": "初级魔法棒",
+    "block.tutorialmod.carrot_block": "胡萝卜土",
+    "item.tutorialmod.carrot_block": "胡萝卜土",
+    "item.tutorialmod.blood_stone": "血石",
+    "item.tutorialmod.wave_wind": "怒涛疾风权杖",
+    "effect.tutorialmod.water": "溺水",
+    "item.tutorialmod.element_apple": "奇怪的苹果",
+    "effect.tutorialmod.element": "神秘之力",
+    "death.attack.element": "%1$s 死于未知的力量"
+}

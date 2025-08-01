@@ -1,0 +1,20 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "tutorialmod:block/carrot_block_activated"
+      },
+      "when": {
+        "activated": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "tutorialmod:block/carrot_block"
+      },
+      "when": {
+        "activated": "false"
+      }
+    }
+  ]
+}

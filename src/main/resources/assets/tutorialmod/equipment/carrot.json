@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "tutorialmod:carrot"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "tutorialmod:carrot"
+      }
+    ]
+  }
+}

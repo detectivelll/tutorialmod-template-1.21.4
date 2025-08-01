@@ -1,0 +1,15 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "#",
+        "#",
+        "D"
+    ],
+    "key": {
+        "#": "minecraft:golden_carrot",
+        "D": "minecraft:diamond_block"
+    },
+    "result": {
+        "id":"tutorialmod:golden_carrot_sword"
+    }
+}
